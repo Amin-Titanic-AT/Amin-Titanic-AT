@@ -1,16 +1,69 @@
-## Hi there 👋
 
-<!--
-**Amin-Titanic-AT/Amin-Titanic-AT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# AMIN | DEVELOPER
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Software Developer & Creative Builder
+
+Building useful software, modern web applications, and innovative digital experiences.
+
+<br>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+</div>
+
+---
+
+## About Me
+
+I'm a developer interested in building practical software and modern digital products.
+
+My focus is on learning, experimenting, and turning ideas into real applications.
+
+## Tech Stack
+
+**Languages**
+- Python
+- JavaScript
+- C++
+- Java
+
+**Web Development**
+- HTML5
+- CSS3
+- JavaScript
+
+**Tools & Platforms**
+- Git
+- GitHub
+- Cloudflare
+
+## Featured Projects
+
+| Project | Description | Status |
+|---|---|---|
+| [StudyFlow](https://github.com/Amin-Titanic-AT/studyflow) | Study & Productivity Platform | In Progress |
+| PrimeLab | Algorithm Visualization | Planned |
+| DataLens | Data Analysis Toolkit | Planned |
+| AlgoLab | Algorithm Laboratory | Planned |
+
+## My Goals
+
+- Build real-world applications.
+- Improve software engineering skills.
+- Explore different programming technologies.
+- Publish useful and well-documented projects.
+
+---
+
+<div align="center">
+
+### BUILD • LEARN • CREATE
+
+Thanks for visiting my GitHub profile!
+
+</div>
